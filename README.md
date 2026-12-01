@@ -63,5 +63,11 @@ Mark: **Cut K**, a solid geometric K split by one diagonal cut (48-unit grid, th
 | `assets/img/logo/kalaread-lockup-light.svg` | Mark + name, dark backgrounds |
 | `assets/img/logo/kalaread-lockup-dark.svg` | Mark + name, light backgrounds |
 | `assets/img/mark.svg` | Favicon |
+| `assets/img/logo/png/kalaread-avatar-dark.png` / `-light.png` | Profile pictures (1024 px, safe for round crops) |
+| `assets/img/logo/png/kalaread-mark-dark.png` / `-light.png` | Mark, transparent, with margins (1024 px) |
+| `assets/img/logo/png/kalaread-lockup-dark.png` / `-light.png` | Mark + name, transparent (2560×560) |
+| `assets/img/logo/png/kalaread-lockup-on-dark.png` / `-on-light.png` | Mark + name on a solid background (2560×560) |
+
+The SVG marks are drawn edge to edge; use the PNGs, which carry margins, wherever an app crops or rounds the image.
 
 The lockups set the name in Geist as live text; convert it to outlines in a vector editor before sending to print. The mark has not been checked against existing trademarks.
