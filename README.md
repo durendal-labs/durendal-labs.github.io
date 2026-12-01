@@ -1,6 +1,6 @@
-# Durendal Labs — website
+# Kalaread Consulting — website
 
-Static, dependency-free homepage for Durendal Labs, the new cybersecurity company. Plain HTML, CSS and JavaScript: no build step.
+Static, dependency-free homepage for Kalaread Consulting, the new cybersecurity company. Plain HTML, CSS and JavaScript: no build step.
 
 ## Run locally
 
@@ -31,7 +31,7 @@ Works as-is on GitHub Pages (Settings → Pages → deploy from `main`, root), N
 
 ## Before going live
 
-- [ ] **Name.** "Durendal Labs" is the chosen name. Before filing the trademark, have a trademark lawyer check prior rights in Italy: an Italian security company already operates as "Durendal" (durendal.it).
+- [ ] **Name.** "Kalaread Consulting" is the chosen name (changed from Durendal Labs on 01/12/2026). Before announcing it or filing the trademark, check prior rights in the EU and Italy (EUIPO, WIPO Global Brand Database, Italian business register) and confirm the domains.
 - [ ] **Contact.** The closing link (`data-contact` in `index.html`) points to `#contact`. Set the real contact address or booking link.
 - [ ] **Case studies.** The work section shows only public research and environment profiles. Client cases can be added only with the client's written consent, anonymised, without prices, contract values or architecture details.
 - [ ] **Imagery.** Photos are hot-linked from Unsplash (Unsplash License, free for commercial use). Replace them with self-hosted or commissioned photography before launch; see the list below.
@@ -54,14 +54,14 @@ All images are shown in greyscale through CSS filters; the originals are untouch
 
 ## Logo
 
-Mark: **Cut D**, a solid D split by one diagonal cut (48-unit grid, the gap is a real mask so it works on any background).
+Mark: **Cut K**, a solid geometric K split by one diagonal cut (48-unit grid, the gap is a real mask so it works on any background).
 
 | File | Use |
 |---|---|
-| `assets/img/logo/durendal-mark-light.svg` | Mark on dark backgrounds |
-| `assets/img/logo/durendal-mark-dark.svg` | Mark on light backgrounds |
-| `assets/img/logo/durendal-lockup-light.svg` | Mark + name, dark backgrounds |
-| `assets/img/logo/durendal-lockup-dark.svg` | Mark + name, light backgrounds |
+| `assets/img/logo/kalaread-mark-light.svg` | Mark on dark backgrounds |
+| `assets/img/logo/kalaread-mark-dark.svg` | Mark on light backgrounds |
+| `assets/img/logo/kalaread-lockup-light.svg` | Mark + name, dark backgrounds |
+| `assets/img/logo/kalaread-lockup-dark.svg` | Mark + name, light backgrounds |
 | `assets/img/mark.svg` | Favicon |
 
 The lockups set the name in Geist as live text; convert it to outlines in a vector editor before sending to print. The mark has not been checked against existing trademarks.
