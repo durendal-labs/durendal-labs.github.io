@@ -1,4 +1,4 @@
-// Durendal Labs — restrained interaction layer.
+// Kalaread Consulting — restrained interaction layer.
 // Scroll reveals, solid nav on scroll, active method step. No dependencies.
 (() => {
   const doc = document.documentElement;
