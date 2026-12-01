@@ -20,7 +20,7 @@ Works as-is on GitHub Pages (Settings → Pages → deploy from `main`, root), N
 |---|---|
 | `index.html` | The homepage: hero, approach, capabilities, method, work & research, contact |
 | `assets/css/style.css` | All styles. Colours and fonts are tokens at the top (`:root`) |
-| `assets/js/main.js` | Scroll reveals, navigation state, band parallax, active method step |
+| `assets/js/main.js` | Scroll reveals, typing effects, navigation state, active method step |
 | `assets/img/mark.svg` | Favicon / mark |
 
 ## Design system
@@ -35,7 +35,6 @@ Works as-is on GitHub Pages (Settings → Pages → deploy from `main`, root), N
 - [ ] **Contact.** The closing link (`data-contact` in `index.html`) points to `#contact`. Set the real contact address or booking link.
 - [ ] **Case studies.** The work section shows only public research and environment profiles. Client cases can be added only with the client's written consent, anonymised, without prices, contract values or architecture details.
 - [ ] **Imagery.** Photos are hot-linked from Unsplash (Unsplash License, free for commercial use). Replace them with self-hosted or commissioned photography before launch; see the list below.
-- [ ] **Hero scan panel.** The "External exposure scan" in the hero is labelled Illustrative: it animates the list of checks, never results or numbers. Keep it that way.
 - [ ] **Facts.** The 48-hour External Perimeter Test and CVE-2025-49618 are the only specific claims on the page. No prices are shown on the site. Keep any new figure verifiable.
 
 ## Image credits (Unsplash)
